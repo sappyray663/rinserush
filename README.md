@@ -4,6 +4,8 @@
 
 **Laundry, handled.** A doorstep laundry and garment-care platform that connects customers, laundry partners and administrators in one place.
 
+**🔗 [Live demo](https://claude.ai/artifact/2bSGX7fCQktmMXUouYhKpc)**
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
@@ -237,10 +239,13 @@ rinserush/
 
 ## 🚀 Getting started
 
-**Option 1: just open it**
+**Option 1: try it live**
+Open the [live demo](https://claude.ai/artifact/2bSGX7fCQktmMXUouYhKpc) in your browser. Use the [demo accounts](#-demo-accounts) below to sign in.
+
+**Option 2: just open it**
 Download the repo and open `index.html` in a browser.
 
-**Option 2: local server (recommended)**
+**Option 3: local server (recommended)**
 ```bash
 git clone https://github.com/Harshit-Gill/rinserush.git
 cd rinserush
@@ -299,6 +304,10 @@ It works the same on Netlify or Vercel: drag and drop the folder, with no build 
 
 ---
 
+## 👨‍💻 Author
+
+**Harshit Gill**, B.Tech CSE (AIML), The NorthCap University, Gurugram
+GitHub: [@Harshit-Gill](https://github.com/Harshit-Gill)
 
 <div align="center">
 
