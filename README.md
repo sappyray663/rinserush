@@ -306,8 +306,8 @@ It works the same on Netlify or Vercel: drag and drop the folder, with no build 
 
 ## 👨‍💻 Author
 
-**Harshit Gill**, B.Tech CSE (AIML), The NorthCap University, Gurugram
-GitHub: [@Harshit-Gill](https://github.com/Harshit-Gill)
+**Saptashwa Ray**, B.Tech CSE (AIML), Siddaganga Institute of Technology, Tumkur
+GitHub: [@sappyray63](https://github.com/sappyray663)
 
 <div align="center">
 
