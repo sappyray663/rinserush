@@ -4,7 +4,7 @@
 
 **Laundry, handled.** A doorstep laundry and garment-care platform that connects customers, laundry partners and administrators in one place.
 
-**🔗 [Live demo](https://claude.ai/artifact/2bSGX7fCQktmMXUouYhKpc)**
+**🔗 [Live demo](https://claude.ai/artifact/2bSGX7fCQktmMXUouYhKpc)](https://claude.ai/artifact/PNjSyH3SGuEityNUovq5x7)**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
